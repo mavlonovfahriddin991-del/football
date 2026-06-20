@@ -1,0 +1,6 @@
+{
+  "name": "Futsal Pro",
+  "description": "Futsal 5v5 futbol o'yini: Botga qarshi va Online uynash rejimlariga ega to'liq brauzer o'yini",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
